@@ -1,0 +1,71 @@
+:root {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  color: #463c3b;
+  background: #fffdfa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --ink: #463c3b;
+  --muted: #877c79;
+  --pink: #e7a5ad;
+  --pink-deep: #bd727d;
+  --pink-pale: #fae9e9;
+  --cream: #fffdfa;
+  --beige: #f6f0e9;
+  --lavender: #eee9f4;
+  --line: #eee7e2;
+  --shadow: 0 16px 42px rgba(80, 57, 48, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+body,
+button,
+a {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--ink);
+  background: #f6dce0;
+}
+
+:focus-visible {
+  outline: 3px solid #bd727d;
+  outline-offset: 3px;
+}

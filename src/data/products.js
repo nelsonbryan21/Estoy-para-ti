@@ -1,0 +1,145 @@
+const imageVariants = (files, labels) =>
+  files.map((file, index) => ({
+    id: file.replace('.jpeg', ''),
+    image: `/images/peluches/${file}`,
+    label: labels?.[index] ?? `Diseño ${index + 1}`,
+  }))
+
+export const products = [
+  {
+    id: 'osito-de-la-suerte',
+    name: 'Osito de la suerte',
+    categoryId: 'ositos',
+    price: 35,
+    description: 'Un osito lleno de color y buenos deseos.',
+    variants: imageVariants(
+      ['oso01.jpeg', 'oso02.jpeg', 'oso03.jpeg', 'oso04.jpeg', 'oso05.jpeg', 'oso06.jpeg'],
+      ['Lila', 'Verde', 'Amarillo', 'Azul', 'Rosa', 'Celeste'],
+    ),
+  },
+  {
+    id: 'conejito-vestido',
+    name: 'Conejito vestido',
+    categoryId: 'animales',
+    price: 32,
+    description: 'Orejas largas, mirada tierna y mucho encanto.',
+    variants: imageVariants(
+      ['conejo01.jpeg', 'conejo02.jpeg', 'conejo03.jpeg', 'conejoA01.jpeg', 'conejoA02.jpeg', 'conejoC02.jpeg'],
+    ),
+  },
+  {
+    id: 'gatita-kitty',
+    name: 'Gatita de lazo',
+    categoryId: 'personajes',
+    price: 38,
+    description: 'Una gatita adorable lista para acompañarte.',
+    variants: imageVariants(['kity01.jpeg', 'kity02.jpeg'], ['Vestido rosa', 'Vestido fucsia']),
+  },
+  {
+    id: 'gatita-esponjosa',
+    name: 'Gatita esponjosa',
+    categoryId: 'personajes',
+    price: 42,
+    description: 'Suavecita y abrazable, con distintos diseños para elegir.',
+    variants: imageVariants(
+      [
+        'kityEsponja01.jpeg',
+        'kityEsponja02.jpeg',
+        'kityEsponja03.jpeg',
+        'kityEsponja04.jpeg',
+        'kityEsponja05.jpeg',
+        'kityEsponja06.jpeg',
+        'kityEsponja07.jpeg',
+      ],
+    ),
+  },
+  {
+    id: 'ovejita',
+    name: 'Ovejita suave',
+    categoryId: 'animales',
+    price: 30,
+    description: 'Una compañera esponjosa para los momentos tranquilos.',
+    variants: imageVariants(
+      ['oveja01.jpeg', 'oveja02.jpeg', 'oveja03.jpeg', 'otraOveja01.jpeg', 'otraOveja02.jpeg'],
+    ),
+  },
+  {
+    id: 'munequita',
+    name: 'Muñequita de cuento',
+    categoryId: 'variados',
+    price: 36,
+    description: 'Una amiga de tela suave para inventar historias.',
+    variants: imageVariants(
+      ['muñequita01.jpeg', 'muñequita02.jpeg', 'muñequita03.jpeg', 'otramuñe01.jpeg', 'otramuñe02.jpeg'],
+    ),
+  },
+  {
+    id: 'elefantito',
+    name: 'Elefantito',
+    categoryId: 'animales',
+    price: 34,
+    description: 'Un pequeño elefante para grandes abrazos.',
+    variants: imageVariants(['elefante01.jpeg']),
+  },
+  {
+    id: 'panda-grande',
+    name: 'Panda grandote',
+    categoryId: 'animales',
+    price: 55,
+    description: 'Un panda grandote que invita a acurrucarse.',
+    variants: imageVariants(['pandaGrande.jpeg']),
+  },
+  {
+    id: 'pinguino',
+    name: 'Pingüino',
+    categoryId: 'animales',
+    price: 32,
+    description: 'Un amiguito polar con un corazón muy cálido.',
+    variants: imageVariants(['penguin.jpeg']),
+  },
+  {
+    id: 'pinguino-dinosaurio',
+    name: 'Pingüino dinosaurio',
+    categoryId: 'personajes',
+    price: 39,
+    description: 'La combinación más tierna de la era jurásica.',
+    variants: imageVariants(
+      ['penguinDino01.jpeg', 'penguinDino02.jpeg', 'penguinDino03.jpeg'],
+    ),
+  },
+  {
+    id: 'pinguino-con-gorro',
+    name: 'Pingüino con gorrito',
+    categoryId: 'animales',
+    price: 36,
+    description: 'Un pingüino abrigadito en varios colores.',
+    variants: imageVariants(
+      [
+        'penguingorro01.jpeg',
+        'penguingorro02.jpeg',
+        'penguingorro03.jpeg',
+        'penguingorro04.jpeg',
+        'penguingorro05.jpeg',
+        'penguingorro06.jpeg',
+        'penguingorro07.jpeg',
+      ],
+      ['Azul', 'Rojo', 'Amarillo', 'Rosa', 'Celeste', 'Lila', 'Verde'],
+    ),
+  },
+  {
+    id: 'tortuguita',
+    name: 'Tortuguita',
+    categoryId: 'animales',
+    price: 32,
+    description: 'Una tortuguita para llevar el cariño a paso lento.',
+    variants: imageVariants(['tortuga01.jpeg', 'tortuga02.jpeg']),
+  },
+  {
+    id: 'tortuga-grande',
+    name: 'Tortuga grandota',
+    categoryId: 'animales',
+    price: 58,
+    description: 'Una compañera grande, suave y lista para abrazar.',
+    variants: imageVariants(['tortugaGrande01.jpeg', 'tortugaGrande02.jpeg']),
+  },
+]
