@@ -21,7 +21,7 @@ export const products = [
         "oso02.jpeg",
         "oso04.jpeg",
         "oso05.jpeg",
-        "oso06.jpeg",
+        // "oso06.jpeg",
       ],
       ["Amarillo", "Lila", "Verde", "Azul", "Rosa", "Celeste"],
     ),
@@ -186,9 +186,9 @@ export const products = [
   },
   {
     id: "pinguino-con-gorrito",
-    name: "Pingüino con gorrito",
+    name: "Pingüino compañero",
     categoryId: "animales",
-    price: 40,
+    price: 45,
     size: 20,
     description: "Un pingüino abrigadito con gorrito.",
     variants: imageVariants(
