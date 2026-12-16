@@ -10,8 +10,8 @@ function Home() {
       <section className="hero-section">
         <div className="hero-content">
           <span className="eyebrow"><Sparkles size={15} /> Un abrazo siempre cerca</span>
-          <h1>Pequeños peluches,<br /><em>grandes sonrisas.</em></h1>
-          <p>Amigos suaves, colores bonitos y mucho cariño. Encuentra ese compañero especial que estaba esperando por ti.</p>
+          <h1>Un detalle que dice mucho,<br /><em>un cariño que siempre está.</em></h1>
+          <p>Porque hay momentos en los que queremos abrazar, acompañar, agradecer, sorprender o simplemente estar... con aquel a quien queremos o estimamos.</p>
           <div className="hero-actions">
             <Link to="/galeria" className="button button-primary">Explorar galería <ArrowRight size={17} /></Link>
             <a href="#categorias" className="button button-text">Conocer colecciones <ArrowDown size={16} /></a>
@@ -20,7 +20,7 @@ function Home() {
         </div>
         <div className="hero-art">
           <div className="hero-image-frame">
-            <img src="/images/peluches/oso01.jpeg" alt="Osito lila de peluche, uno de nuestros tiernos amigos" fetchPriority="high" />
+            <img src="/logo.jpeg" alt="Logo de Estoy aquí para ti" fetchPriority="high" />
           </div>
           <div className="hero-sticker"><Heart size={16} fill="currentColor" /><span>hecho para<br />abrazar</span></div>
           <span className="hero-sparkle sparkle-one">✳</span>
@@ -33,7 +33,7 @@ function Home() {
         <div className="section-heading">
           <div>
             <span className="eyebrow">Un mundo para descubrir</span>
-            <h2>¿Qué te gustaría abrazar?</h2>
+            <h2>¿Qué te gustaría expresar?</h2>
           </div>
           <Link className="text-link" to="/galeria">Ver todos <ArrowRight size={16} /></Link>
         </div>

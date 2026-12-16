@@ -176,28 +176,13 @@
 
 .about-story {
   display: grid;
-  grid-template-columns: 0.82fr 1fr;
-  align-items: center;
-  gap: 85px;
+  grid-template-columns: minmax(0, 850px);
+  justify-content: center;
   padding: 82px 45px;
 }
 
-.about-story-image {
-  height: 365px;
-  overflow: hidden;
-  background: var(--beige);
-  border-radius: 45% 45% 19px 19px;
-}
-
-.about-story-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 38%;
-}
-
 .about-story-copy h2 {
-  max-width: 430px;
+  max-width: 760px;
   margin: 12px 0 17px;
   font-size: 38px;
 }
@@ -209,47 +194,17 @@
   line-height: 1.9;
 }
 
-.about-story-copy .button {
-  margin-top: 11px;
-}
-
-.about-values {
-  display: grid;
-  width: min(1080px, calc(100% - 64px));
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  margin: 0 auto 84px;
-}
-
-.about-value {
-  padding: 25px;
-  background: #f8f3ef;
-  border-radius: 17px;
-}
-
-.about-value > span {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  color: var(--pink-deep);
-  background: white;
-  border-radius: 50%;
-}
-
-.about-value h3 {
-  margin: 15px 0 7px;
-  color: var(--ink);
-  font-family: Georgia, serif;
-  font-size: 17px;
-  font-weight: 600;
-}
-
-.about-value p {
-  margin: 0;
+.about-story-copy ul {
+  margin: 0 0 18px;
+  padding-left: 22px;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.about-story-copy .about-story-ending {
+  color: var(--ink);
+  font-weight: 700;
 }
 
 @media (max-width: 1050px) {
@@ -259,9 +214,8 @@
   }
 
   .about-story {
-    gap: 45px;
-    padding-right: 10px;
-    padding-left: 10px;
+    padding-right: 35px;
+    padding-left: 35px;
   }
 }
 
@@ -315,29 +269,12 @@
   }
 
   .about-story {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr);
     padding: 52px 0;
-  }
-
-  .about-story-image {
-    width: min(100%, 380px);
-    height: 300px;
-    justify-self: center;
   }
 
   .about-story-copy h2 {
     font-size: 33px;
   }
 
-  .about-values {
-    width: min(100% - 36px, 560px);
-    grid-template-columns: 1fr;
-    gap: 12px;
-    margin-bottom: 58px;
-  }
-
-  .about-value {
-    padding: 20px;
-  }
 }

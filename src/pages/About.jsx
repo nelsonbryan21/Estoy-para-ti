@@ -1,5 +1,4 @@
-import { Heart, Sparkles, Star } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { Heart, Sparkles } from 'lucide-react'
 
 function About() {
   return (
@@ -7,8 +6,7 @@ function About() {
       <section className="page-banner about-banner">
         <div className="page-banner-copy">
           <span className="eyebrow"><Heart size={14} /> Un espacio hecho con cariño</span>
-          <h1>La ternura también<br /><em>se comparte.</em></h1>
-          <p>En Estoy aquí para ti creemos que un peluche puede convertir un día cualquiera en un recuerdo bonito.</p>
+          <h1>DIOS ESTÁ CUANDO<br /><em>CUIDAMOS DEL OTRO</em></h1>
         </div>
         <div className="about-banner-image">
           <img src="/images/peluches/oveja01.jpeg" alt="Ovejita suave de nuestra colección" />
@@ -16,32 +14,25 @@ function About() {
         </div>
       </section>
       <section className="section about-story">
-        <div className="about-story-image">
-          <img src="/images/peluches/muñequita01.jpeg" alt="Muñequita de peluche con vestido verde" loading="lazy" />
-        </div>
         <div className="about-story-copy">
-          <span className="eyebrow">Nuestra pequeña historia</span>
-          <h2>Un amigo suave para cada historia.</h2>
-          <p>Esta tienda nace de algo sencillo: compartir la alegría de encontrar un peluche que se siente como un abrazo. Cada uno de nuestros amigos tiene su propia personalidad y está listo para acompañar nuevas aventuras.</p>
-          <p>Nos encanta que puedas elegir entre distintos animalitos, personajes y colores. Por eso, cuando un diseño tiene varias versiones, puedes descubrirlas directamente en la galería.</p>
-          <Link className="button button-primary" to="/galeria">Conocer los peluches <Heart size={16} /></Link>
-        </div>
-      </section>
-      <section className="about-values">
-        <div className="about-value">
-          <span><Heart size={20} /></span>
-          <h3>Mucho cariño</h3>
-          <p>Una colección elegida pensando en regalar sonrisas.</p>
-        </div>
-        <div className="about-value">
-          <span><Sparkles size={20} /></span>
-          <h3>Suaves y especiales</h3>
-          <p>Diseños tiernos con detalles que los hacen únicos.</p>
-        </div>
-        <div className="about-value">
-          <span><Star size={20} /></span>
-          <h3>Para todos</h3>
-          <p>Un compañero ideal para grandes y pequeños.</p>
+          <span className="eyebrow">Nuestra esencia</span>
+          <h2>¿Quiénes somos?</h2>
+          <p>Somos Aquí estoy, una marca que nace de una idea sencilla, pero llena de significado: todos necesitamos sentirnos queridos, acompañados y recordados.</p>
+          <p>Creemos en el poder de los pequeños gestos, en una sonrisa inesperada, en un abrazo que llega en el momento indicado y en esos detalles que, sin decir demasiado, pueden cambiar el día de alguien.</p>
+          <p>Nacimos para convertir los regalos en una forma de expresar emociones.</p>
+          <p>Ofrecemos peluches cuidadosamente seleccionados por su encanto, suavidad y calidad, además de detalles especiales que hacen de cada regalo una experiencia única.</p>
+          <p>Pero nuestra esencia va mucho más allá de los productos que ofrecemos.</p>
+          <p>Queremos ayudarte a decir aquello que a veces cuesta expresar:</p>
+          <ul>
+            <li>Cuando quieres decirle a alguien cuánto lo quieres.</li>
+            <li>Cuando deseas acompañarlo en un momento difícil.</li>
+            <li>Cuando necesitas regalarle ánimo y esperanza.</li>
+            <li>Cuando quieres celebrar una alegría o un logro.</li>
+            <li>Cuando simplemente deseas recordarle que es importante para ti.</li>
+          </ul>
+          <p>Queremos que cada persona que encuentre un regalo en Aquí estoy descubra una manera especial de transmitir sus sentimientos.</p>
+          <p>Nuestra esencia es estar presentes a través de los detalles.</p>
+          <p className="about-story-ending">Porque un regalo puede ser pequeño, pero representa un sentimiento gigante.</p>
         </div>
       </section>
     </div>

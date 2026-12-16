@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 import ProductCard from './ProductCard.jsx'
+import { formatPrice, formatSize, getProductPrice, getProductSize } from '../utils/productDetails.js'
 
 function ProductModal({ selection, onClose }) {
   const [variantIndex, setVariantIndex] = useState(
@@ -59,7 +60,8 @@ function ProductModal({ selection, onClose }) {
           <span className="product-category">{activeVariant.label}</span>
           <h2 id="modal-product-name">{product.name}</h2>
           <p>{product.description}</p>
-          <strong className="modal-price">${product.price.toFixed(2)}</strong>
+          <strong className="modal-price">{formatPrice(getProductPrice(product, activeVariant))}</strong>
+          <span className="modal-size">Tamaño: {formatSize(getProductSize(product, activeVariant))}</span>
           {product.variants.length > 1 && (
             <div className="modal-variants" aria-label="Selecciona un diseño">
               {product.variants.map((variant, index) => (

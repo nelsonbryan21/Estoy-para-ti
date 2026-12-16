@@ -262,9 +262,8 @@ main {
 .hero-image-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 43%;
-  transform: scale(1.02);
+  object-fit: contain;
+  object-position: center;
 }
 
 .hero-sticker {

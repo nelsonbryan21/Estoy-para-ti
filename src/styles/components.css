@@ -116,6 +116,20 @@
   font-weight: 500;
 }
 
+.product-size {
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.product-size span {
+  margin-right: 4px;
+  color: #9a8f8b;
+  font-size: 10px;
+  font-weight: 500;
+}
+
 .variant-row {
   display: flex;
   align-items: center;
@@ -281,9 +295,17 @@
 }
 
 .modal-price {
+  display: block;
   margin-top: 19px;
   color: var(--pink-deep);
   font-size: 18px;
+}
+
+.modal-size {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .modal-variants {

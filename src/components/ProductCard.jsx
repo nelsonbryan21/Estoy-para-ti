@@ -1,9 +1,12 @@
 import { Heart, Images, MessageCircle } from 'lucide-react'
 import { useState } from 'react'
 import { createProductInquiryUrl } from '../utils/whatsapp.js'
+import { formatPrice, formatSize, getProductPrice, getProductSize } from '../utils/productDetails.js'
 
 function ProductCard({ product, categoryName, onOpen }) {
   const [selectedVariant, setSelectedVariant] = useState(product.variants[0])
+  const price = getProductPrice(product, selectedVariant)
+  const size = getProductSize(product, selectedVariant)
 
   return (
     <article className="product-card">
@@ -20,7 +23,8 @@ function ProductCard({ product, categoryName, onOpen }) {
       <div className="product-info">
         <span className="product-category">{categoryName}</span>
         <h3>{product.name}</h3>
-        <div className="product-price"><span>Precio</span> ${product.price.toFixed(2)}</div>
+        <div className="product-price"><span>Precio</span> {formatPrice(price)}</div>
+        <div className="product-size"><span>Tamaño</span> {formatSize(size)}</div>
         {product.variants.length > 1 && (
           <div className="variant-row" aria-label={`Diseños disponibles para ${product.name}`}>
             <span className="variant-label">{product.variants.length} diseños</span>

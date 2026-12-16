@@ -1,4 +1,5 @@
 import { store } from '../data/store.js'
+import { formatPrice, formatSize, getProductPrice, getProductSize } from './productDetails.js'
 
 export function createProductInquiryUrl(product, variant, origin) {
   const phoneNumber = store.whatsappNumber.replace(/\D/g, '')
@@ -7,7 +8,8 @@ export function createProductInquiryUrl(product, variant, origin) {
     'Hola, quisiera consultar sobre este peluche:',
     `Producto: ${product.name}`,
     `Variante: ${variant.label}`,
-    `Precio: $${product.price.toFixed(2)}`,
+    `Precio: ${formatPrice(getProductPrice(product, variant))}`,
+    `Tamaño: ${formatSize(getProductSize(product, variant))}`,
     `Imagen: ${imageUrl}`,
   ].join('\n')
 
