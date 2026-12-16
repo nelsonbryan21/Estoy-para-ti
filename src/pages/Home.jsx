@@ -9,9 +9,9 @@ function Home() {
     <>
       <section className="hero-section">
         <div className="hero-content">
-          <span className="eyebrow"><Sparkles size={15} /> Un abrazo siempre cerca</span>
+          <span className="eyebrow"><Sparkles size={15} /> Los actos demuestran sentimientos</span>
           <h1>Un detalle que dice mucho,<br /><em>un cariño que siempre está.</em></h1>
-          <p>Porque hay momentos en los que queremos abrazar, acompañar, agradecer, sorprender o simplemente estar... con aquel a quien queremos o estimamos.</p>
+          <p>Porque hay momentos en los que queremos abrazar, acompañar, agradecer, sorprender o simplemente estar... con aquella personita a quien queremos o estimamos.</p>
           <div className="hero-actions">
             <Link to="/galeria" className="button button-primary">Explorar galería <ArrowRight size={17} /></Link>
             <a href="#categorias" className="button button-text">Conocer colecciones <ArrowDown size={16} /></a>
@@ -22,7 +22,7 @@ function Home() {
           <div className="hero-image-frame">
             <img src="/logo.jpeg" alt="Logo de Estoy aquí para ti" fetchPriority="high" />
           </div>
-          <div className="hero-sticker"><Heart size={16} fill="currentColor" /><span>hecho para<br />abrazar</span></div>
+          <div className="hero-sticker"><Heart size={16} fill="currentColor" /><span>Aquí estoy</span></div>
           <span className="hero-sparkle sparkle-one">✳</span>
           <span className="hero-sparkle sparkle-two">✦</span>
         </div>
@@ -34,6 +34,7 @@ function Home() {
           <div>
             <span className="eyebrow">Un mundo para descubrir</span>
             <h2>¿Qué te gustaría expresar?</h2>
+            <p className="section-subtitle">Con nuestros peluches bellos, de calidad, antialérgicos, con un encanto especial.</p>
           </div>
           <Link className="text-link" to="/galeria">Ver todos <ArrowRight size={16} /></Link>
         </div>

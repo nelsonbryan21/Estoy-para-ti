@@ -23,6 +23,7 @@ function ProductCard({ product, categoryName, onOpen }) {
       <div className="product-info">
         <span className="product-category">{categoryName}</span>
         <h3>{product.name}</h3>
+        {product.subtitle && <p className="product-subtitle">{product.subtitle}</p>}
         <div className="product-price"><span>Precio</span> {formatPrice(price)}</div>
         <div className="product-size"><span>Tamaño</span> {formatSize(size)}</div>
         {product.variants.length > 1 && (

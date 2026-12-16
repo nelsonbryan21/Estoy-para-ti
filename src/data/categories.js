@@ -3,7 +3,7 @@ export const categories = [
     id: 'ositos',
     name: 'Ositos',
     description: 'Abrazos que caben en tus brazos',
-    image: '/images/peluches/oso01.jpeg',
+    image: '/images/peluches/oso03.jpeg',
   },
   {
     id: 'animales',
